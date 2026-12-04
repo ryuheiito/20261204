@@ -1,0 +1,12 @@
+[REPAIR]
+dem_zips =
+    output1.zip
+source_tiffs =
+    output_N14151E100463_N12903E102023_UM_DTM_1.tif
+output_folder = repaired_force_v5_output1
+mode = force_edge
+dem_types = dem,dem1,dem2,dem3,dem4
+levels = 10,11,12
+tolerance_m = 0.15
+edge_cells = 20
+edge_policy = tile_or_source
